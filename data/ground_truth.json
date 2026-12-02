@@ -1,0 +1,14 @@
+{
+  "fiche_fr.png": {
+    "langue": "fr",
+    "nom_entreprise": "Atlas Logistique Médicale SARL",
+    "matricule_fiscal": "1234567/B/A/M/000",
+    "adresse": "15 Rue des Oliviers, Résidence Les Jasmins, 2080 Ariana, Tunisie"
+  },
+  "fiche_ar.png": {
+    "langue": "ar",
+    "nom_entreprise": "شركة النخيل للخدمات الصحية",
+    "matricule_fiscal": "7654321/K/A/M/000",
+    "adresse": "25 نهج الياسمين، حي النصر، 1082 أريانة، تونس"
+  }
+}

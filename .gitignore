@@ -1,0 +1,17 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Modèles Tesseract téléchargés (voir scripts/download_models.py)
+tessdata/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tests
+.pytest_cache/

@@ -1,0 +1,23 @@
+{
+  "fichier": "fiche_fr.png",
+  "langue": "fr",
+  "nom_entreprise": "Atlas Logistique Médicale SARL",
+  "matricule_fiscal": "1234567/B/A/M/000",
+  "adresse": "15 Rue des Oliviers, Résidence Les Jasmins, 2080 Ariana, Tunisie",
+  "details": {
+    "nom_entreprise": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0
+    },
+    "matricule_fiscal": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0
+    },
+    "adresse": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0,
+      "lignes": 2
+    }
+  },
+  "duree_secondes": 1.45
+}

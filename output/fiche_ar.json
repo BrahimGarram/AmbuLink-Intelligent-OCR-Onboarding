@@ -1,0 +1,23 @@
+{
+  "fichier": "fiche_ar.png",
+  "langue": "ar",
+  "nom_entreprise": "شركة النخيل للخدمات الصحية",
+  "matricule_fiscal": "7654321/K/A/M/000",
+  "adresse": "25 نهج الياسمين، حي النصر، 1082 أريانة، تونس",
+  "details": {
+    "nom_entreprise": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0
+    },
+    "matricule_fiscal": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0
+    },
+    "adresse": {
+      "methode": "etiquette",
+      "score_etiquette": 100.0,
+      "lignes": 2
+    }
+  },
+  "duree_secondes": 2.85
+}
